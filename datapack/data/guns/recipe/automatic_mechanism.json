@@ -1,0 +1,39 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "#  ",
+        "iR ",
+        "Iii"
+    ],
+    "key": {
+        "#": "minecraft:lever",
+        "i": "minecraft:iron_ingot",
+        "R": "minecraft:repeater",
+        "I": "minecraft:iron_nugget"
+    },
+    "result": {
+        "id": "carrot_on_a_stick",
+        "components": {
+            "item_name": "Automatic Mechanism",
+            "lore": [
+                {
+                    "color": "blue",
+                    "italic": true,
+                    "text": "Inhouse Guns"
+                },
+                {
+                    "color": "dark_gray",
+                    "italic": false,
+                    "text": "Seems incomplete. Might need a handle.."
+                }
+            ],
+            "rarity": "common",
+            "custom_model_data": {
+                "strings": [
+                    "inhouse_guns:automatic_mechanism"
+                ]
+            },
+            "custom_data": "{crafting_item:1b,custom_item: \"inhouse_guns:automatic_mechanism\"}"
+        }
+    }
+}

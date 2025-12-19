@@ -1,0 +1,4 @@
+item replace entity @s weapon.offhand with air
+item replace entity @s weapon.mainhand with carrot_on_a_stick[max_damage=486,damage=0,repairable={items:["repeating_command_block"]},item_name='Powder Scattergun',lore=[{"color":"blue","italic":true,"text":"Inhouse Guns"},{"color":"dark_gray","text":"Attachments: None"},{"color":"dark_gray","text":"\"This.. is my boomstick!\""},{"color":"dark_gray","italic":false,"text":"Right click to aim, right click again to shoot."}],rarity="uncommon",custom_model_data={strings:["inhouse_guns:scattergun","_idle"]},custom_data={custom_item:"inhouse_guns:scattergun"}]
+
+playsound minecraft:block.iron_trapdoor.close player @s ~ ~ ~ 1 1

@@ -1,10 +1,80 @@
 {
-    "hand_animation_on_swap" : true,
+    "hand_animation_on_swap": true,
     "model": {
         "type": "minecraft:select",
         "property": "custom_model_data",
         "index": 0,
         "cases": [
+            {
+                "when": "inhouse_guns:alloyed_barrel",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "inhouse_guns:item/crafting/alloyed_barrel"
+                }
+            },
+            {
+                "when": "inhouse_guns:tempered_barrel",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "inhouse_guns:item/crafting/tempered_barrel"
+                }
+            },
+            {
+                "when": "inhouse_guns:alloyed_tank",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "inhouse_guns:item/crafting/alloyed_tank"
+                }
+            },
+            {
+                "when": "inhouse_guns:flamebelcher_body",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "inhouse_guns:item/crafting/flamebelcher_body"
+                }
+            },
+            {
+                "when": "inhouse_guns:long_stock",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "inhouse_guns:item/crafting/long_stock"
+                }
+            },
+            {
+                "when": "inhouse_guns:short_stock",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "inhouse_guns:item/crafting/short_stock"
+                }
+            },
+            {
+                "when": "inhouse_guns:rifle_body",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "inhouse_guns:item/crafting/rifle_body"
+                }
+            },
+            {
+                "when": "inhouse_guns:short_body",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "inhouse_guns:item/crafting/short_body"
+                }
+            },
+            {
+                "when": "inhouse_guns:revolver_body",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "inhouse_guns:item/crafting/revolver_body"
+                }
+            },
+            {
+                "when": "inhouse_guns:simple_handle",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "inhouse_guns:item/crafting/simple_handle"
+                }
+            },
             {
                 "when": "inhouse_guns:powder_rifle",
                 "model": {
@@ -172,6 +242,13 @@
                 "model": {
                     "type": "minecraft:model",
                     "model": "inhouse_guns:item/sculk_piercer"
+                }
+            },
+            {
+                "when": "inhouse_guns:momentum_core",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "inhouse_guns:item/momentum_core"
                 }
             }
         ],

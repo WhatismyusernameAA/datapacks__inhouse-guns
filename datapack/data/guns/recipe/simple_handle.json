@@ -1,0 +1,38 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "#i",
+        "OL"
+    ],
+    "key": {
+        "#": "minecraft:quartz",
+        "i": "minecraft:iron_ingot",
+        "O": "minecraft:oak_planks",
+        "L": "minecraft:lever"
+    },
+    "result": {
+        "id": "carrot_on_a_stick",
+        "components": {
+            "item_name": "Simple Handle",
+            "lore": [
+                {
+                    "color": "blue",
+                    "italic": true,
+                    "text": "Inhouse Guns"
+                },
+                {
+                    "color": "dark_gray",
+                    "italic": false,
+                    "text": "Seems incomplete. Might need a stock.."
+                }
+            ],
+            "rarity": "common",
+            "custom_model_data": {
+                "strings": [
+                    "inhouse_guns:simple_handle"
+                ]
+            },
+            "custom_data": "{crafting_item:1b,custom_item: \"inhouse_guns:simple_handle\"}"
+        }
+    }
+}

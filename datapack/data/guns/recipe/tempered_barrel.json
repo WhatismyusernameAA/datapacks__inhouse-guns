@@ -1,0 +1,36 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        " #",
+        "# "
+    ],
+    "key": {
+        "#": "minecraft:repeating_command_block"
+    },
+    "result": {
+        "id": "minecraft:carrot_on_a_stick",
+        "count": 1,
+        "components": {
+            "rarity": "common",
+            "item_name": "Tempered Barrel",
+            "lore": [
+                {
+                    "color": "blue",
+                    "italic": true,
+                    "text": "Inhouse Guns"
+                },
+                {
+                    "color": "dark_gray",
+                    "italic": false,
+                    "text": "Seems incomplete. Might need a body.."
+                }
+            ],
+            "minecraft:custom_model_data": {
+                "strings": [
+                    "inhouse_guns:tempered_barrel"
+                ]
+            },
+            "minecraft:custom_data": "{crafting_item:1b,custom_item:\"inhouse_guns:tempered_barrel\"}"
+        }
+    }
+}
