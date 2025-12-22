@@ -5,7 +5,7 @@
         "#  "
     ],
     "key": {
-        "#": "minecraft:oak_planks",
+        "#": "#minecraft:planks",
         "i": "minecraft:iron_ingot"
     },
     "result": {

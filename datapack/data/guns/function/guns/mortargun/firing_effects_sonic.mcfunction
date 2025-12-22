@@ -1,5 +1,5 @@
 # set maximum range
-scoreboard players set @s gwp__gun-range 10
+scoreboard players set @s gwp__gun-range 18
 
 # add "did shot" tag, and then set raycast;
 tag @s add gwp__shot

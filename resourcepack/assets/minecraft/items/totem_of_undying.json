@@ -1,0 +1,19 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "custom_model_data",
+        "cases": [
+            {
+                "when": "inhouse_guns:breezy_soda",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "inhouse_guns:item/breezy_soda"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "model",
+            "model": "item/totem_of_undying"
+        }
+    }
+}

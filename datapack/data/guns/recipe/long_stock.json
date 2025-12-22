@@ -7,7 +7,7 @@
     ],
     "key": {
         "i": "minecraft:iron_ingot",
-        "O": "minecraft:oak_planks"
+        "O": "#minecraft:planks"
     },
     "result": {
         "id": "carrot_on_a_stick",

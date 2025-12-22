@@ -5,14 +5,14 @@
             "function": "set_custom_data",
             "tag": {
                 "attachment" : {
-                    "type" : "inhouse_guns:momentum_channel"
+                    "type" : "inhouse_guns:momentum_core"
                 }
             }
         },
         {
             "function": "set_lore",
             "lore": [
-                {"color":"blue","italic": false,"text":"Attachments: Momentum Channel"}
+                {"color":"blue","italic": false,"text":"Attachments: Momentum Core"}
             ],
             "mode": "replace_section",
             "offset": 1,
@@ -23,7 +23,7 @@
             "strings": {
                 "mode": "replace_section",
                 "values": [
-                    "inhouse_guns:momentum_channel"
+                    "inhouse_guns:momentum_core"
                 ],
                 "offset": 2,
                 "size": 1

@@ -23,7 +23,7 @@
                     "mainhand": {
                         "items": "minecraft:carrot_on_a_stick",
                         "components": {
-                            "minecraft:custom_data": "{custom_item:\"inhouse_guns:momentum_channel\"}"
+                            "minecraft:custom_data": "{custom_item:\"inhouse_guns:momentum_core\"}"
                         }
                     }
                 }

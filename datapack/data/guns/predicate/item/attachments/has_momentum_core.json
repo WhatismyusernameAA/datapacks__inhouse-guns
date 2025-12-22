@@ -10,7 +10,7 @@
                         "predicates": {
                             "minecraft:custom_data": {
                                 "attachment": {
-                                    "type": "inhouse_guns:momentum_channel"
+                                    "type": "inhouse_guns:momentum_core"
                                 }
                             }
                         }
@@ -27,7 +27,7 @@
                         "predicates": {
                             "minecraft:custom_data": {
                                 "attachment": {
-                                    "type": "inhouse_guns:momentum_channel"
+                                    "type": "inhouse_guns:momentum_core"
                                 }
                             }
                         }
