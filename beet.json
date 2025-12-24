@@ -2,15 +2,15 @@
     "name": "Inhouse Guns",
     "author": "TCORInHouse",
     "description": "developing extra bombastic features for minecraft.",
-    "version": "1.4.5",
+    "version": "1.4.5 (1.21.11)",
     "data_pack": {
         "load": ["datapack"],
-        "pack_format": 88,
+        "pack_format": 94.1,
         "zipped": true
     },
     "resource_pack": {
         "load": ["resourcepack"],
-        "pack_format": 71,
+        "pack_format": 75,
         "zipped": true
     },
     "output": "../builds",

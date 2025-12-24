@@ -6,9 +6,9 @@
         "B  "
     ],
     "key": {
-        "#": "minecraft:sculk_catalyst",
+        "#": "minecraft:repeating_command_block",
         "E": "minecraft:echo_shard",
-        "B": "minecraft:bone_block"
+        "B": "minecraft:bone"
     },
     "result": {
         "id": "minecraft:carrot_on_a_stick",

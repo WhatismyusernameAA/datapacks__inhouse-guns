@@ -1,6 +1,7 @@
 {
     "values": [
         "guns:guns/powder-rifle/powder_rifle_holding_check",
-        "guns:guns/revolver/holding_check"
+        "guns:guns/revolver/holding_check",
+        "guns:guns/machine_gun/holding_check"
     ]
 }

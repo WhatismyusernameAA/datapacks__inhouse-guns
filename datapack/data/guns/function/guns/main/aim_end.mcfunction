@@ -9,3 +9,4 @@ execute if predicate guns:item/scattergun/scattergun_holding run function guns:g
 execute if predicate guns:item/guns/revolver/holding run function guns:guns/revolver/aiming_lower
 execute if predicate guns:item/guns/flamebelcher/holding run function guns:guns/flamebelcher/aiming_lower
 execute if predicate guns:item/guns/mortargun/holding run function guns:guns/mortargun/aiming_lower
+execute if predicate guns:item/guns/machine_gun/holding run function guns:guns/machine_gun/aiming_lower
